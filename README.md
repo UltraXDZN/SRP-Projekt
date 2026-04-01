@@ -4,4 +4,4 @@ Ovo je projekt za kolegij Skladišta i rudarenje podataka na 3. godini prijedipl
 
 Glavni dataset za ovaj projekt je: https://www.kaggle.com/datasets/adnanelouardi/600k-fitness-exercise-and-workout-program-dataset
 
-Autor: Juraj Crljenka
+Autor: Juraj Crljenko
