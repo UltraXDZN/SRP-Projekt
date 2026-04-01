@@ -1,1 +1,5 @@
 600k-fitness-exercise-and-workout-program-dataset/*
+*/__pycache__/*
+2_relational_model/processed/*.csv
+*/processed/*.csv
+*/processed/*
