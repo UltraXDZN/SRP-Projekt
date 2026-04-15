@@ -16,15 +16,24 @@ import sqlalchemy
 from sqlalchemy import text
 from pandas.testing import assert_frame_equal
 import warnings
+from pathlib import Path
+from dotenv import load_dotenv
 
 warnings.filterwarnings("ignore")
+
+# Load environment variables from .env file
+env_path = Path(__file__).parent / ".env"
+load_dotenv(dotenv_path=env_path)
 
 
 class TestDatabaseImport(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         """Spajanje na bazu podataka i učitavanje podataka"""
-        DATABASE_URL = os.environ.get("DATABASE_URL")
+        DATABASE_URL = os.environ.get(
+            "DATABASE_URL",
+            "postgresql://postgres:password@localhost:5432/fitness_db_rudarenje"
+        )
         cls.engine = sqlalchemy.create_engine(DATABASE_URL)
         cls.connection = cls.engine.connect()
 
