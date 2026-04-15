@@ -2,20 +2,6 @@ from pathlib import Path
 
 import pandas as pd
 
-"""
-2. Skripta za predprocesiranje skupa podataka
-
-Predprocesiranje je prilagodeno skupu:
-600k-fitness-exercise-and-workout-program-dataset/programs_detailed_boostcamp_kaggle.csv
-
-Na temelju analize iz Checkpointa 1 radimo:
-- pretvorbu datumskih stupaca iz stringa u datetime
-- uklanjanje redaka s nedostajucim vrijednostima
-- normalizaciju naziva stupaca (mala slova + donja crta)
-- uklanjanje duplikata
-- random podjelu skupa na 80:20
-"""
-
 # Odredivanje putanje do CSV datoteke
 CSV_FILE_PATH = Path(
     "../600k-fitness-exercise-and-workout-program-dataset/programs_detailed_boostcamp_kaggle.csv"
