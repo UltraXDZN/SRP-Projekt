@@ -3,3 +3,4 @@
 2_relational_model/processed/*.csv
 */processed/*.csv
 */processed/*
+*/*.env
